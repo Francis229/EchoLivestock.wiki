@@ -7,3 +7,15 @@ It will operate in terms of modules. The following will be the modules; module f
 
 In order to use the website, the user must have a smartphone or a laptop and needs network access.
 
+
+ASSIGNMENT 2.
+The structure model.
+
+![model1](https://github.com/Francis229/EchoLivestock/assets/140255670/3431cf90-2263-4caf-a252-c35aaeb22d3d)
+
+
+Class diagram.
+
+![Class diagram](https://github.com/Francis229/EchoLivestock/assets/140255670/2006a6f5-ee22-46b9-ae87-6eccdb28eec6)
+
+
