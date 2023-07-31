@@ -25,7 +25,8 @@ Flowchart.
 ![Flow chart](https://github.com/Francis229/EchoLivestock/assets/140255670/8bac7850-097a-4c00-87c9-7867c9547245)
 
 
-Usecase diagram 
+Use case diagram 
+
 ![usecase](https://github.com/Francis229/EchoLivestock/assets/140255670/07f9a991-7af5-4797-860e-36246abc6791)
 
 
