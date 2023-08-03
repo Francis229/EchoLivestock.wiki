@@ -21,8 +21,9 @@ Class diagram.
 
 Flowchart.
 
+![login flow chart](https://github.com/Francis229/EchoLivestock/assets/140255670/39baaa3e-fe33-48ff-b8bd-13497fafacaf)
 
-![Flow chart](https://github.com/Francis229/EchoLivestock/assets/140255670/8bac7850-097a-4c00-87c9-7867c9547245)
+
 
 
 Use case diagram 
